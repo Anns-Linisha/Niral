@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerAI | Find Your Path, Build Your Future</title>
+    <meta name="description" content="AI-powered platform for personalized career guidance, skill gap analysis, and job matching for students and fresh graduates.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <i data-lucide="zap" class="logo-icon"></i>
+                <span>CareerAI</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#solution">How it works</a></li>
+                <li><a href="#testimonials">Success Stories</a></li>
+            </ul>
+            <div class="nav-btns">
+                <a href="#" class="btn btn-outline">Log In</a>
+                <a href="#" class="btn btn-primary">Sign Up</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge">AI-Powered Career Guidance</span>
+                <h1>Find the Right Career. <span class="text-gradient">Build the Right Skills.</span> Get the Right Job.</h1>
+                <p>CareerAI uses advanced machine learning to provide personalized paths for your professional journey. Stop guessing and start growing.</p>
+                <div class="hero-btns">
+                    <a href="#" class="btn btn-primary btn-lg">Get Started</a>
+                    <a href="#" class="btn btn-secondary btn-lg">Sign Up</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>10k+</strong>
+                        <span>Users</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>500+</strong>
+                        <span>Career Paths</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>95%</strong>
+                        <span>Match Rate</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="image-blob"></div>
+                <img src="career_ai_hero_student_1777009420578.png" alt="Student using CareerAI" class="hero-img">
+            </div>
+        </div>
+    </header>
+
+    <!-- Problem Section -->
+    <section class="section problem" id="problem">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-subtitle">The Reality</span>
+                <h2>Feeling Lost in Your Career Search?</h2>
+                <p>The transition from college to the professional world is full of obstacles.</p>
+            </div>
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="icon-box red"><i data-lucide="help-circle"></i></div>
+                    <h3>Career Confusion</h3>
+                    <p>80% of students struggle to choose the right career path amidst endless options.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="icon-box orange"><i data-lucide="map"></i></div>
+                    <h3>Lack of Guidance</h3>
+                    <p>Traditional counseling is often generic and doesn't account for modern industry trends.</p>
+                </div>
+                <div class="problem-card">
+                    <div class="icon-box purple"><i data-lucide="alert-triangle"></i></div>
+                    <h3>Skill Mismatch</h3>
+                    <p>Graduates often lack the specific technical and soft skills employers are actually looking for.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="section solution" id="solution">
+        <div class="container grid-2">
+            <div class="solution-image">
+                <div class="ai-visual">
+                    <!-- Dynamic SVG/Visual code here or a stylized element -->
+                    <div class="brain-icon"><i data-lucide="cpu"></i></div>
+                    <div class="orbit-item item-1"><i data-lucide="code"></i></div>
+                    <div class="orbit-item item-2"><i data-lucide="pie-chart"></i></div>
+                    <div class="orbit-item item-3"><i data-lucide="briefcase"></i></div>
+                </div>
+            </div>
+            <div class="solution-content">
+                <span class="section-subtitle">Our Solution</span>
+                <h2>Personalized Guidance Powered by AI</h2>
+                <p>CareerAI analyzes your unique profile—skills, interests, and education—to map out the most efficient path to your dream job.</p>
+                <ul class="solution-list">
+                    <li><i data-lucide="check-circle" class="text-green"></i> Dynamic skill recommendation engines</li>
+                    <li><i data-lucide="check-circle" class="text-green"></i> Real-time industry trend analysis</li>
+                    <li><i data-lucide="check-circle" class="text-green"></i> Interest-based career discovery</li>
+                </ul>
+                <a href="#" class="btn btn-primary mt-2">Discover Your Path</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section features bg-light" id="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Everything You Need to Succeed</h2>
+                <p>Powerful tools designed to accelerate your professional growth.</p>
+            </div>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <i data-lucide="compass" class="feature-icon"></i>
+                    <h3>Career Recommendations</h3>
+                    <p>Discover roles you never knew existed, perfectly matched to your strengths.</p>
+                </div>
+                <div class="feature-card">
+                    <i data-lucide="trending-up" class="feature-icon"></i>
+                    <h3>Skill Gap Analysis</h3>
+                    <p>We identify what's missing between where you are and where you want to be.</p>
+                </div>
+                <div class="feature-card">
+                    <i data-lucide="lightbulb" class="feature-icon"></i>
+                    <h3>AI Skill Suggestions</h3>
+                    <p>Get personalized learning paths and course recommendations to close gaps.</p>
+                </div>
+                <div class="feature-card">
+                    <i data-lucide="search" class="feature-icon"></i>
+                    <h3>Job Matching & Alerts</h3>
+                    <p>Get notified about opportunities that aren't just jobs, but the right next steps.</p>
+                </div>
+                <div class="feature-card">
+                    <i data-lucide="layout" class="feature-icon"></i>
+                    <h3>User Dashboard</h3>
+                    <p>Track your progress, manage applications, and refine your goals in one place.</p>
+                </div>
+                <div class="feature-card">
+                    <i data-lucide="users" class="feature-icon"></i>
+                    <h3>Network Insights</h3>
+                    <p>Connect with mentors and peers in your target industry.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Users Section -->
+    <section class="section target-users">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2>Built For You</h2>
+            </div>
+            <div class="target-grid">
+                <div class="target-item">
+                    <img src="https://images.unsplash.com/photo-1523240715632-693122c6085a?auto=format&fit=crop&q=80&w=400" alt="Students">
+                    <div class="target-overlay">
+                        <h3>College Students</h3>
+                        <p>Start early and pick the right electives/internships.</p>
+                    </div>
+                </div>
+                <div class="target-item">
+                    <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&q=80&w=400" alt="Graduates">
+                    <div class="target-overlay">
+                        <h3>Fresh Graduates</h3>
+                        <p>Navigate the transition with confidence and clarity.</p>
+                    </div>
+                </div>
+                <div class="target-item">
+                    <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&q=80&w=400" alt="Job Seekers">
+                    <div class="target-overlay">
+                        <h3>Job Seekers</h3>
+                        <p>Find the right role that aligns with your long-term goals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits">
+        <div class="container">
+            <div class="benefits-wrapper">
+                <div class="benefit-box">
+                    <i data-lucide="clock"></i>
+                    <h4>Saves Time</h4>
+                    <p>Eliminate months of aimless searching with direct career paths.</p>
+                </div>
+                <div class="benefit-box">
+                    <i data-lucide="target"></i>
+                    <h4>Better Decisions</h4>
+                    <p>Data-driven insights lead to choices you won't regret later.</p>
+                </div>
+                <div class="benefit-box">
+                    <i data-lucide="rocket"></i>
+                    <h4>Improves Opportunities</h4>
+                    <p>Be the first to know about jobs and skills that matter.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials bg-light" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Success Stories</h2>
+                <p>Hear from users who transformed their careers with CareerAI.</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"CareerAI showed me I was a perfect fit for UX Research, a field I hadn't even considered. The skill gap analysis was a game changer!"</p>
+                    <div class="testimonial-user">
+                        <div class="avatar blue">S</div>
+                        <div>
+                            <h4>Sarah Jain</h4>
+                            <span>Psychology Graduate</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"As a CS student, I was overwhelmed. This platform helped me focus on the right tech stack and landed me an internship in 3 weeks."</p>
+                    <div class="testimonial-user">
+                        <div class="avatar green">R</div>
+                        <div>
+                            <h4>Rahul Verma</h4>
+                            <span>Engineering Student</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section final-cta">
+        <div class="container">
+            <div class="cta-card">
+                <h2>Start Your Career Journey Today</h2>
+                <p>Join thousands of students and graduates building their future with CareerAI.</p>
+                <a href="#" class="btn btn-white btn-lg">Sign Up Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="logo">
+                        <i data-lucide="zap" class="logo-icon"></i>
+                        <span>CareerAI</span>
+                    </div>
+                    <p>Empowering the next generation of professionals with AI-driven clarity.</p>
+                    <div class="social-icons">
+                        <a href="#"><i data-lucide="linkedin"></i></a>
+                        <a href="#"><i data-lucide="twitter"></i></a>
+                        <a href="#"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li><i data-lucide="mail"></i> hello@careerai.com</li>
+                        <li><i data-lucide="phone"></i> +1 (555) 000-0000</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CareerAI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
